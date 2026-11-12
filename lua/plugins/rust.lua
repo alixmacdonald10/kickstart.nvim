@@ -79,7 +79,8 @@ return {
         config = function()
             require("neotest").setup({
                 adapters = {
-                    require("neotest-rust")
+                    require("neotest-rust"),
+                    require("easy-dotnet.neotest"),
                 }
             })
             vim.keymap.set('n', '<leader>ltr', ':Neotest run<CR>', { noremap = true, silent = true, desc = 'Run Tests'})
