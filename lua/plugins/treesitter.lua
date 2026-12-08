@@ -20,7 +20,12 @@ return {
   config = function()
     local ts = require 'nvim-treesitter'
 
-    ts.setup {}
+    ts.setup {
+      highlight = {
+        enable = true,
+        disable = { 'just' },
+      },
+    }
 
     local langs = {
       'bash',
@@ -37,7 +42,6 @@ return {
       'xml',
       'lua',
       'make',
-      'just',
       'luadoc',
       'markdown',
       'markdown_inline',
@@ -61,8 +65,7 @@ return {
       ts.install(langs)
     else
       vim.notify(
-        'nvim-treesitter: `tree-sitter` CLI not found, skipping parser install.\n'
-          .. 'Install it (`sudo pacman -S tree-sitter-cli`), then run `:TSUpdate`.',
+        'nvim-treesitter: `tree-sitter` CLI not found, skipping parser install',
         vim.log.levels.WARN
       )
     end
