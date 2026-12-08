@@ -25,10 +25,10 @@ return {
     },
     opts = {
       workspaces = {
-        { name = 'software', path = '~/vaults/vault-software' },
+        { name = 'software', path = '~/Repos/vault-software' },
         {
           name = 'writing',
-          path = '~/vaults/vault-writing',
+          path = '~/writing/vault-writing',
         },
       },
       mappings = {
